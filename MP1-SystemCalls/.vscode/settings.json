@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "*.cpp": "cpp",
+        "atomic": "c",
+        "fstream": "c",
+        "sstream": "c",
+        "spinlock.h": "c",
+        "defs.h": "c"
+    }
+}
